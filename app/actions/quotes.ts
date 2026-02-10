@@ -7,7 +7,7 @@ import type { PivotConfig } from "@/lib/calculations/pivot"
 /**
  * Converts a saved quote back to PivotConfig format
  */
-export function quoteToPivotConfig(quote: any, spans: any[]): PivotConfig {
+function quoteToPivotConfig(quote: any, spans: any[]): PivotConfig {
   // Separate spans by diameter
   const spans_8_5_8: number[] = []
   const spans_6_5_8: number[] = []
